@@ -126,3 +126,5 @@ https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/DASH-FTA/SoyonGegeeruulegch.
 https://cdn4.skygo.mn/live/disk1/Khugjim/DASH-FTA/Khugjim.mpd
 #EXTINF:-1 ,Mongol HD 
 https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8
+#EXTINF:-1 ,TaliinMGLTV
+https://cdn3.skygo.mn/live/disk1/TMGLTV/DASH-FTA/TMGLTV.mpd
