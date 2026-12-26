@@ -1,307 +1,307 @@
 #EXTM3U x-tvg-url="https://epgshare01.online"
 
-#EXTINF:-1 tvg-id="AsianBox.mn" group-title="蒙古直播",AsianBox (1080p)
+#EXTINF:-1 tvg-id="AsianBox.mn",AsianBox (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",Auto TV (1080p)
+#EXTINF:-1 tvg-id="",Auto TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Bloomberg.TV.MGL.mn" group-title="蒙古直播",Bloomberg TV Mongolia HD (1080p)
+#EXTINF:-1 tvg-id="Bloomberg.TV.MGL.mn",Bloomberg TV Mongolia HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="C1.mn" group-title="蒙古直播",C1 (1080p)
+#EXTINF:-1 tvg-id="C1.mn",C1 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Central.TV.mn" group-title="蒙古直播",Central TV (1080p)
+#EXTINF:-1 tvg-id="Central.TV.mn",Central TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",Channel 11 (1080p)
+#EXTINF:-1 tvg-id="",Channel 11 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Cinema.HD.mn" group-title="蒙古直播",Cinema (1080p)
+#EXTINF:-1 tvg-id="Cinema.HD.mn",Cinema (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",CNBC MGL (1080p)
+#EXTINF:-1 tvg-id="",CNBC MGL (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Dreambox.mn" group-title="蒙古直播",Dream TV (1080p)
+#EXTINF:-1 tvg-id="Dreambox.mn",Dream TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",Eagle News HD (1080p)
+#EXTINF:-1 tvg-id="",Eagle News HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Боловсрол.ТВ.mn" group-title="蒙古直播",Education (1080p)
+#EXTINF:-1 tvg-id="Боловсрол.ТВ.mn",Education (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="ETV.HD.mn" group-title="蒙古直播",ETV (1080p)
+#EXTINF:-1 tvg-id="ETV.HD.mn",ETV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",Gandan TV (1080p)
+#EXTINF:-1 tvg-id="",Gandan TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",Global TV (1080p)
+#EXTINF:-1 tvg-id="",Global TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Малчин.HD.mn" group-title="蒙古直播",Malchin TV (1080p)
+#EXTINF:-1 tvg-id="Малчин.HD.mn",Malchin TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="MN25.mn" group-title="蒙古直播",MN25 (1080p)
+#EXTINF:-1 tvg-id="MN25.mn",MN25 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="МҮОНТ.mn" group-title="蒙古直播",MNB (1080p)
+#EXTINF:-1 tvg-id="МҮОНТ.mn",MNB (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="MNB.Sport.mn" group-title="蒙古直播",MNB Sport (1080p)
+#EXTINF:-1 tvg-id="MNB.Sport.mn",MNB Sport (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",MNB World (1080p)
+#EXTINF:-1 tvg-id="",MNB World (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="MNB.Гэр.Бүл.mn" group-title="蒙古直播",MNB Гэр бүл (1080p)
+#EXTINF:-1 tvg-id="MNB.Гэр.Бүл.mn",MNB Гэр бүл (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Mонголын.Мэдээ.mn" group-title="蒙古直播",MNB Монголын Мэдээ (1080p)
+#EXTINF:-1 tvg-id="Mонголын.Мэдээ.mn",MNB Монголын Мэдээ (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="MNC.mn" group-title="蒙古直播",MNC (1080p)
+#EXTINF:-1 tvg-id="MNC.mn",MNC (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",MNplus
+#EXTINF:-1 tvg-id="",MNplus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="MovieBox.mn" group-title="蒙古直播",MovieBox (1080p)
+#EXTINF:-1 tvg-id="MovieBox.mn",MovieBox (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",Nei Monggol TV (960p)
+#EXTINF:-1 tvg-id="",Nei Monggol TV (960p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="NTV.mn" group-title="蒙古直播",NTV (1080p)
+#EXTINF:-1 tvg-id="NTV.mn",NTV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",ONTV (1080p)
+#EXTINF:-1 tvg-id="",ONTV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Парламент.телевиз.mn" group-title="蒙古直播",Parliament TV (1080p)
+#EXTINF:-1 tvg-id="Парламент.телевиз.mn",Parliament TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",Popcorn (1080p)
+#EXTINF:-1 tvg-id="",Popcorn (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="SBN.mn" group-title="蒙古直播",SBN (1080p)
+#EXTINF:-1 tvg-id="SBN.mn",SBN (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Star.TV.mn" group-title="蒙古直播",Star TV (1080p)
+#EXTINF:-1 tvg-id="Star.TV.mn",Star TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Сүлд.ТВ.mn" group-title="蒙古直播",Suld TV (1080p)
+#EXTINF:-1 tvg-id="Сүлд.ТВ.mn",Suld TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",TenGer TV (1080p)
+#EXTINF:-1 tvg-id="",TenGer TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="TM.mn" group-title="蒙古直播",TM TV (1080p)
+#EXTINF:-1 tvg-id="TM.mn",TM TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="TV5.mn" group-title="蒙古直播",TV5 HD (1080p)
+#EXTINF:-1 tvg-id="TV5.mn",TV5 HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="TV7.mn" group-title="蒙古直播",TV7 (1080p)
+#EXTINF:-1 tvg-id="TV7.mn",TV7 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="TV8.mn" group-title="蒙古直播",TV8 HD (1080p)
+#EXTINF:-1 tvg-id="TV8.mn",TV8 HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="TV9.mn" group-title="蒙古直播",TV9 HD (1080p)
+#EXTINF:-1 tvg-id="TV9.mn",TV9 HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="UBS-1.mn" group-title="蒙古直播",UBS (1080p)
+#EXTINF:-1 tvg-id="UBS-1.mn",UBS (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",Өлзий ТВ (1080p)
+#EXTINF:-1 tvg-id="",Өлзий ТВ (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",Соён Гэгээрүүлэгч (1080p)
+#EXTINF:-1 tvg-id="",Соён Гэгээрүүлэгч (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",Хөгжим (1080p)
+#EXTINF:-1 tvg-id="",Хөгжим (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="Монгол.ТВ.mn" group-title="蒙古直播",Mongol HD
+#EXTINF:-1 tvg-id="Монгол.ТВ.mn",Mongol HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=8000
 https://skygo.mn
 
-#EXTINF:-1 tvg-id="" group-title="蒙古直播",TaliinMGLTV
+#EXTINF:-1 tvg-id="",TaliinMGLTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://skygo.mn
 #EXTVLCOPT:http-reconnect=true
