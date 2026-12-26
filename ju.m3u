@@ -1,133 +1,133 @@
-#EXTM3U x-tvg-url="https://epgshare01.online"
-#EXTINF:-1 tvg-id="AsianBox.mn",AsianBox (1080p)
+#EXTM3U x-tvg-url="http://epgshare01.online/epgshare01/epg_ripper_MN1.xml.gz"
+#EXTINF:-1 tvg-id="AsianBox.mn" tvg-logo="https://i.imgur.com/1G4P3cP.png",AsianBox (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/AsianBOX/DASH-FTA/AsianBOX.mpd
-#EXTINF:-1 tvg-id="",Auto TV (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/s4lM9kK.png",Auto TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/AutoTV/DASH-FTA/AutoTV.mpd
-#EXTINF:-1 tvg-id="Bloomberg.TV.MGL.mn",Bloomberg TV Mongolia HD (1080p)
+#EXTINF:-1 tvg-id="Bloomberg.TV.MGL.mn" tvg-logo="https://i.imgur.com/8N4hE7W.png",Bloomberg TV Mongolia HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/BloombergMon/DASH-FTA/BloombergMon.mpd
-#EXTINF:-1 tvg-id="C1.mn",C1 (1080p)
+#EXTINF:-1 tvg-id="C1.mn" tvg-logo="https://i.imgur.com/8z7E2B8.png",C1 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/C1/DASH-FTA/C1.mpd
-#EXTINF:-1 tvg-id="Central.TV.mn",Central TV (1080p)
+#EXTINF:-1 tvg-id="Central.TV.mn" tvg-logo="https://i.imgur.com/p9h2t5b.png",Central TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Ekh_Oron/DASH-FTA/Ekh_Oron.mpd
-#EXTINF:-1 tvg-id="",Channel 11 (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/6t4L9vB.png",Channel 11 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Channel11/DASH-FTA/Channel11.mpd
-#EXTINF:-1 tvg-id="Cinema.HD.mn",Cinema (1080p)
+#EXTINF:-1 tvg-id="Cinema.HD.mn" tvg-logo="https://i.imgur.com/Q3k9P2m.png",Cinema (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd
-#EXTINF:-1 tvg-id="",CNBC MGL (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/Y8f2K4s.png",CNBC MGL (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/CNBC/DASH-FTA/CNBC.mpd
-#EXTINF:-1 tvg-id="Dreambox.mn",Dream TV (1080p)
+#EXTINF:-1 tvg-id="Dreambox.mn" tvg-logo="https://i.imgur.com/2V8xM7n.png",Dream TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Dreambox/DASH-FTA/Dreambox.mpd
-#EXTINF:-1 tvg-id="",Eagle News HD (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/W3q5R9c.png",Eagle News HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Eagle/DASH-FTA/Eagle.mpd
-#EXTINF:-1 tvg-id="Боловсрол.ТВ.mn",Education (1080p)
+#EXTINF:-1 tvg-id="Боловсрол.ТВ.mn" tvg-logo="https://i.imgur.com/9L4tK8p.png",Education (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Education/DASH-FTA/Education.mpd
-#EXTINF:-1 tvg-id="ETV.HD.mn",ETV (1080p)
+#EXTINF:-1 tvg-id="ETV.HD.mn" tvg-logo="https://i.imgur.com/4M7xV2q.png",ETV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd
-#EXTINF:-1 tvg-id="",Gandan TV (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/7P2nH5w.png",Gandan TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/GTV/DASH-FTA/GTV.mpd
-#EXTINF:-1 tvg-id="",Global TV (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/5R9cT3z.png",Global TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/GlobalTV/DASH-FTA/GlobalTV.mpd
-#EXTINF:-1 tvg-id="Малчин.HD.mn",Malchin TV (1080p)
+#EXTINF:-1 tvg-id="Малчин.HD.mn" tvg-logo="https://i.imgur.com/3K8vN6m.png",Malchin TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Malchin/DASH-FTA/Malchin.mpd
-#EXTINF:-1 tvg-id="MN25.mn",MN25 (1080p)
+#EXTINF:-1 tvg-id="MN25.mn" tvg-logo="https://i.imgur.com/8D4pL1x.png",MN25 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/MN25/DASH-FTA/MN25.mpd
-#EXTINF:-1 tvg-id="МҮОНТ.mn",MNB (1080p)
+#EXTINF:-1 tvg-id="МҮОНТ.mn" tvg-logo="https://i.imgur.com/2H6jM9r.png",MNB (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/MNB/DASH-FTA/MNB.mpd
-#EXTINF:-1 tvg-id="MNB.Sport.mn",MNB Sport (1080p)
+#EXTINF:-1 tvg-id="MNB.Sport.mn" tvg-logo="https://i.imgur.com/9F3wQ7y.png",MNB Sport (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/MNBSport/DASH-FTA/MNBSport.mpd
-#EXTINF:-1 tvg-id="",MNB World (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/4G7zX2v.png",MNB World (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd
-#EXTINF:-1 tvg-id="MNB.Гэр.Бүл.mn",MNB Гэр бүл (1080p)
+#EXTINF:-1 tvg-id="MNB.Гэр.Бүл.mn" tvg-logo="https://i.imgur.com/6B5kN8c.png",MNB Гэр бүл (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/MNB_Family/DASH-FTA/MNB_Family.mpd
-#EXTINF:-1 tvg-id="Mонголын.Мэдээ.mn",MNB Монголын Мэдээ (1080p)
+#EXTINF:-1 tvg-id="Mонголын.Мэдээ.mn" tvg-logo="https://i.imgur.com/1C9vM4t.png",MNB Монголын Мэдээ (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/MNB2/DASH-FTA/MNB2.mpd
-#EXTINF:-1 tvg-id="MNC.mn",MNC (1080p)
+#EXTINF:-1 tvg-id="MNC.mn" tvg-logo="https://i.imgur.com/7E2xP6n.png",MNC (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/MNCTV/DASH-FTA/MNCTV.mpd
-#EXTINF:-1 tvg-id="",MNplus
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/3J8rL5w.png",MNplus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn3.skygo.mn/live/disk1/MNplus91/DASH-FTA/MNplus91.mpd
-#EXTINF:-1 tvg-id="MovieBox.mn",MovieBox (1080p)
+#EXTINF:-1 tvg-id="MovieBox.mn" tvg-logo="https://i.imgur.com/5M4tQ9z.png",MovieBox (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Moviebox/DASH-FTA/Moviebox.mpd
-#EXTINF:-1 tvg-id="",Nei Monggol TV (960p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/8P7wR2x.png",Nei Monggol TV (960p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
-#EXTINF:-1 tvg-id="NTV.mn",NTV (1080p)
+#EXTINF:-1 tvg-id="NTV.mn" tvg-logo="https://i.imgur.com/2S9zV4c.png",NTV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/NTVHD.mpd
-#EXTINF:-1 tvg-id="",ONTV (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/9T3xN7m.png",ONTV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/ONTV/DASH-FTA/ONTV.mpd
-#EXTINF:-1 tvg-id="Парламент.телевиз.mn",Parliament TV (1080p)
+#EXTINF:-1 tvg-id="Парламент.телевиз.mn" tvg-logo="https://i.imgur.com/4W6cK1p.png",Parliament TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Parlament/DASH-FTA/Parlament.mpd
-#EXTINF:-1 tvg-id="",Popcorn (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/6X8vH5r.png",Popcorn (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Popcorn/DASH-FTA/Popcorn.mpd
-#EXTINF:-1 tvg-id="SBN.mn",SBN (1080p)
+#EXTINF:-1 tvg-id="SBN.mn" tvg-logo="https://i.imgur.com/1Z2nM9y.png",SBN (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/SBN/DASH-FTA/SBN.mpd
-#EXTINF:-1 tvg-id="Star.TV.mn",Star TV (1080p)
+#EXTINF:-1 tvg-id="Star.TV.mn" tvg-logo="https://i.imgur.com/7A5pL3v.png",Star TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Star/DASH-FTA/Star.mpd
-#EXTINF:-1 tvg-id="Сүлд.ТВ.mn",Suld TV (1080p)
+#EXTINF:-1 tvg-id="Сүлд.ТВ.mn" tvg-logo="https://i.imgur.com/3C8rQ6c.png",Suld TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/SuldTV/DASH-FTA/SuldTV.mpd
-#EXTINF:-1 tvg-id="",TenGer TV (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/5E4tW2t.png",TenGer TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/VTV/DASH-FTA/VTV.mpd
-#EXTINF:-1 tvg-id="TM.mn",TM TV (1080p)
+#EXTINF:-1 tvg-id="TM.mn" tvg-logo="https://i.imgur.com/8G7wY9n.png",TM TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/TM/DASH-FTA/TM.mpd
-#EXTINF:-1 tvg-id="TV5.mn",TV5 HD (1080p)
+#EXTINF:-1 tvg-id="TV5.mn" tvg-logo="https://i.imgur.com/2H9zA4w.png",TV5 HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/TV5HD/DASH-FTA/TV5HD.mpd
-#EXTINF:-1 tvg-id="TV7.mn",TV7 (1080p)
+#EXTINF:-1 tvg-id="TV7.mn" tvg-logo="https://i.imgur.com/9J3xC7z.png",TV7 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/TV7/DASH-FTA/TV7.mpd
-#EXTINF:-1 tvg-id="TV8.mn",TV8 HD (1080p)
+#EXTINF:-1 tvg-id="TV8.mn" tvg-logo="https://i.imgur.com/4K6cE1x.png",TV8 HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/TV8HD/DASH-FTA/TV8HD.mpd
-#EXTINF:-1 tvg-id="TV9.mn",TV9 HD (1080p)
+#EXTINF:-1 tvg-id="TV9.mn" tvg-logo="https://i.imgur.com/6L8vG5c.png",TV9 HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd
-#EXTINF:-1 tvg-id="UBS-1.mn",UBS (1080p)
+#EXTINF:-1 tvg-id="UBS-1.mn" tvg-logo="https://i.imgur.com/1M2nJ9m.png",UBS (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/UBSHD/DASH-FTA/UBSHD.mpd
-#EXTINF:-1 tvg-id="",Өлзий ТВ (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/7N5pL3p.png",Өлзий ТВ (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/UlziiTV/DASH-FTA/UlziiTV.mpd
-#EXTINF:-1 tvg-id="",Соён Гэгээрүүлэгч (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/3P8rN6r.png",Соён Гэгээрүүлэгч (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/DASH-FTA/SoyonGegeeruulegch.mpd
-#EXTINF:-1 tvg-id="",Хөгжим (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/5Q4tP2y.png",Хөгжим (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Khugjim/DASH-FTA/Khugjim.mpd
-#EXTINF:-1 tvg-id="Монгол.ТВ.mn",Mongol HD
+#EXTINF:-1 tvg-id="Монгол.ТВ.mn" tvg-logo="https://i.imgur.com/8R7wR9v.png",Mongol HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8
-#EXTINF:-1 tvg-id="",TaliinMGLTV
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/2S9zT4c.png",TaliinMGLTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn3.skygo.mn/live/disk1/TMGLTV/DASH-FTA/TMGLTV.mpd
